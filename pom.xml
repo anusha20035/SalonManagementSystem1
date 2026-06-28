@@ -30,7 +30,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <!-- ඔයාගේ Main Class එක මෙතන සඳහන් කරන්න -->
+                         
                             <mainClass>org.LoginForm</mainClass>
                         </manifest>
                     </archive>
